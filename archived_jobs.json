@@ -1,5 +1,24 @@
 [
   {
+    "id": "mer0004ai2",
+    "title": "Werkstudent*in E-Systemintegration für Data Engineering und Analytics",
+    "company": "Mercedes-Benz Group",
+    "url": "https://jobs.mercedes-benz.com/en/werkstudent*in-e-systemintegration-fur-data-engineering-und-analytics-246660-mer0004ai2",
+    "location": "Sindelfingen, Germany",
+    "city": "Sindelfingen",
+    "country": "Germany",
+    "posted_date": "2026-11-13",
+    "updated_time": null,
+    "source": "Phenom:jobs.mercedes-benz.com",
+    "scraped_at": "2026-11-13T17:00:03.203354",
+    "domain": "mercedes-benz.com",
+    "description": "Tasks \nWir im Team MB.OS-Integration, HW/SW/Car-Package-Management & E/E-Planung (E/E – Elektrik/Elektronik) verantworten die E/E-Releaseplanung, das E/E-Releasemanagement, die Methodik FiFA@EE, die präventive Prüfung der Codierdatendokumentation (FiFA4QNT) sowie den Gesamt-FROP. Zudem stellen wir die konsistente Dokumentation zwischen verschiedenen IT-Systemen sicher und schaffen damit die Grundlage für nachgelagerte Release-Rollout-Prozesse wie Over-the-Air-Updates (OTA), die Software-Tankstelle und die Fahrzeuginbetriebnahme in der Prototypenproduktion. Zur Analyse und Visualisierung der Daten nutzen wir Power-BI-Dashboards, deren Datenpipeline auf Python, PySpark und Azure Databricks basiert. Für diesen spannenden und zukunftsorientierten Aufgabenbereich suchen wir Dich als Praktikant*in.\nDeine Aufgaben im Einzelnen:\nEntwicklung und Weiterentwicklung von Power-BI-Dashboards zur Analyse und präventiven Prüfung von Hardware- und Codierdatendokumentationen\nNutzung von Python, PySpark und SQL zur Datenaufbereitung, Analyse und Automatisierung von Prozessen\nAufnahme, Analyse und Abstimmung fachlicher Anforderungen in enger Zusammenarbeit mit den Fachbereichen\nUmsetzung technischer Lösungen gemeinsam mit teaminternen und teamübergreifenden Entwicklungspartner*innen\nOptimierung, Pflege und Weiterentwicklung bestehender Datenmodelle, Dashboards und Berechnungslogiken\nDokumentation von Dashboards, Datenmodellen und Datenverarbeitungsprozessen sowie Sicherstellung der Datenqualität und Datenintegrität\nDas bieten wir Dir:\nEin offenes und motiviertes Team mit enger Einbindung in aktuelle Projekte\nDie Möglichkeit, eigene Ideen einzubringen und aktiv an der Umsetzung neuer Anforderungen mitzuwirken\nEin modernes Arbeitsumfeld mit aktuellen Technologien wie Azure Databricks, Power BI, Python und GitLab\nEigenverantwortliche Aufgaben mit fachlichem Gestaltungsspielraum\nWertvolle Einblicke in die Entwicklung und Absicherung softwarebasierter Fahrzeugfunktionen im MB.OS-Umfeld\nDie ...",
+    "salary": null,
+    "job_type": null,
+    "department": null,
+    "archived_at": "2026-12-12T02:10:10.480289"
+  },
+  {
     "id": "2726432",
     "title": "Research Engineer (Applied Scientist) - Team Pastel (all genders)",
     "company": "Zalando",
