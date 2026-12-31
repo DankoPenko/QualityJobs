@@ -1,5 +1,24 @@
 [
   {
+    "id": "mer0004bn2",
+    "title": "Student*in für Masterarbeit zur anforderungsbasierten Testautomatisierung mit LLM für ADAS-Systeme",
+    "company": "Mercedes-Benz Group",
+    "url": "https://jobs.mercedes-benz.com/en/student*in-fur-masterarbeit-zur-anforderungsbasierten-testautomatisierung-mit-llm-fur-adas-systeme-251024-mer0004bn2",
+    "location": "Sindelfingen, Germany",
+    "city": "Sindelfingen",
+    "country": "Germany",
+    "posted_date": "2026-12-11",
+    "updated_time": null,
+    "source": "Phenom:jobs.mercedes-benz.com",
+    "scraped_at": "2026-12-12T02:10:00.189293",
+    "domain": "mercedes-benz.com",
+    "description": "Tasks \nUnsere Abteilung ist im Umfeld der ADAS-Softwareentwicklung mit dem Schwerpunkt Fehlermanagement tätig. Die Softwareentwicklung umfasst das gesamte V-Modell einschließlich der Systemaspekte, die zunächst im Rahmen einer Use-Case-Analyse betrachtet werden. Die daraus entstehenden Arbeitsprodukte durchlaufen anschließend weitere Integrationsschritte. In den einzelnen Integrationsstufen können Fehler identifiziert werden.\nDa sich diese Integrationsschritte über verschiedene Fachbereiche und Instanzen erstrecken, soll durch eine präzisere Use-Case-Analyse mit anschließendem Requirements Engineering eine formale Sprache entwickelt werden, aus der sich sowohl Software als auch automatisierte Testfälle ableiten lassen.\nDiese Herausforderungen kommen auf Sie zu:\nEntwicklung einer formalen und eindeutigen Syntaxsprache für die Beschreibung von Anforderungen und Testfällen\nEntwicklung von Patterns, anhand derer lokale Large Language Models (LLMs) automatisiert Testfälle generieren können\nUntersuchung von Restriktionen und Konzepten zur Nutzung von LLMs im Entwicklungsprozess unter Berücksichtigung der Anforderungen der ISO 26262 und der Voraussetzungen für eine Zertifizierung\nDie Tätigkeit kann ab Februar 2027 beginnen.\nDie endgültige Themenfindung erfolgt in Abstimmung mit der Hochschule, Ihnen und uns. \nQualifications \n\nStudium im Bereich Software Engineering, Mechatronik, Embedded Systems oder eines vergleichbaren Studiengangs\nSichere Deutsch- und Englischkenntnisse in Wort und Schrift\nSicherer Umgang mit Microsoft Office\nEngagement und Teamfähigkeit\nAnalytische Denkweise sowie eine strategische Arbeitsweise\nKenntnisse im Bereich Künstliche Intelligenz\nKenntnisse in Skriptsprachen, beispielsweise Python\nZusätzliche Informationen: \nWir freuen uns auf Ihre Online-Bewerbung mit Lebenslauf, Zeugnissen, aktueller Immatrikulationsbescheinigung mit Angabe des Fachsemesters und Nachweis über die Regelstudienzeit. Ein Anschreiben ist optional. Bitte vergessen Sie nicht im On...",
+    "salary": null,
+    "job_type": null,
+    "department": null,
+    "archived_at": "2026-12-31T17:00:25.185644"
+  },
+  {
     "id": "R000159017",
     "title": "Duales Studium Data Science/Artificial Intelligence (m/f/d) at DHBW Mannheim, Start 1. September 2027",
     "company": "Procter & Gamble",
